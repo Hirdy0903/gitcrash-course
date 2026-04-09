@@ -10,3 +10,6 @@ console.log("message 3")
 function name{
     console.log("hirdyansh hoon ji hirdyansh branch me ")
 }
+function 2{
+    console.log("hirdyansh hoon ji hirdyansh branch me 2nd branch ke andar  ")
+}
