@@ -4,3 +4,4 @@ function printMessage(){
     console.log("hello world")
 }
 console.log("message 2")
+console.log("message 3")
